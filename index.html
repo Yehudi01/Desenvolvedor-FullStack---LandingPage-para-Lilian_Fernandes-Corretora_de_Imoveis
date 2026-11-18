@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lilian Fernandes — Corretora de Imóveis de Luxo em Brasília</title>
+  <meta name="description" content="Lilian Fernandes, corretora de imóveis de luxo em Brasília. Curadoria personalizada, imóveis off-market e negociação estratégica no Lago Sul e arredores. CRECI 25.216.">
+  <meta name="theme-color" content="#0d0c0a">
+  <meta property="og:title" content="Lilian Fernandes — Imóveis de Luxo em Brasília">
+  <meta property="og:description" content="O imóvel certo não se encontra. Se descobre. Curadoria personalizada e atendimento individual.">
+  <meta property="og:image" content="assets/img/hero2.webp">
+  <link rel="icon" href="assets/img/logo-mark.webp">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="pre-panel pre-top"></div>
+  <div class="pre-panel pre-bottom"></div>
+  <div class="pre-center">
+    <div class="pre-mark">
+      <img src="assets/img/logo-mark.webp" alt="" class="pre-mark-ghost">
+      <img src="assets/img/logo-mark.webp" alt="" class="pre-mark-fill" id="preFill">
+    </div>
+    <div class="pre-name"><span>Lilian</span><span>Fernandes</span></div>
+    <div class="pre-line"><i id="preBar"></i></div>
+    <div class="pre-meta"><span>Imóveis de alto padrão</span><b id="preCount">000</b></div>
+  </div>
+</div>
+
+<div class="progress" id="progress"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span></span></div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <a href="#topo" class="brand" aria-label="Lilian Fernandes — início">
+    <img src="assets/img/logo-horizontal.webp" alt="Lilian Fernandes">
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#diferenciais">Diferenciais</a>
+    <a href="#metodo">Método</a>
+    <a href="#perfil">Para quem é</a>
+    <a href="#resultados">Resultados</a>
+    <a href="#faq">Dúvidas</a>
+  </nav>
+  <a href="https://wa.me/5561983401000?text=Ol%C3%A1%2C%20Lilian!%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar." class="btn btn-sm btn-gold nav-cta" target="_blank" rel="noopener" data-magnetic>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a12 12 0 0 0 5.6 1.4C18.6 23.7 24 18.4 24 11.8c0-3.2-1.2-6.1-3.5-8.3zM12 21.6c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2C2.1 6.4 6.5 2 12 2c2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.1c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg>
+    WhatsApp
+  </a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#diferenciais">Diferenciais</a>
+    <a href="#metodo">Método</a>
+    <a href="#perfil">Para quem é</a>
+    <a href="#resultados">Resultados</a>
+    <a href="#faq">Dúvidas</a>
+    <a href="#contato" class="gold">Contato</a>
+  </nav>
+  <p>CRECI nº 25.216 · Brasília — DF</p>
+</div>
+
+<main id="topo">
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-media">
+    <img src="assets/img/hero2.webp" alt="Lilian Fernandes, corretora de imóveis de luxo em Brasília" fetchpriority="high">
+  </div>
+  <div class="hero-shade"></div>
+  <div class="hero-grain"></div>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow reveal-up" data-d="0"><span class="rule"></span>Corretora de imóveis de luxo · Brasília</p>
+      <h1 class="hero-title" aria-label="O imóvel certo não se encontra. Se descobre.">
+        <span class="line"><span class="line-in">O imóvel certo</span></span>
+        <span class="line"><span class="line-in">não se encontra.</span></span>
+        <span class="line gold"><span class="line-in"><em>Se descobre.</em></span></span>
+      </h1>
+      <p class="hero-sub reveal-up" data-d="3">
+        Um atendimento individual, desenhado para o seu objetivo: <strong>comprar a residência dos sonhos</strong>, <strong>vender pelo melhor valor</strong>, <strong>investir com segurança</strong> ou <strong>mudar de cidade — ou de país — com tranquilidade.</strong>
+      </p>
+      <div class="hero-actions reveal-up" data-d="4">
+        <a href="https://wa.me/5561983401000?text=Ol%C3%A1%2C%20Lilian!%20Gostaria%20de%20uma%20conversa%20reservada%20sobre%20im%C3%B3veis." target="_blank" rel="noopener" class="btn btn-gold btn-lg" data-magnetic>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a12 12 0 0 0 5.6 1.4C18.6 23.7 24 18.4 24 11.8c0-3.2-1.2-6.1-3.5-8.3zM12 21.6c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2C2.1 6.4 6.5 2 12 2c2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.1c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg>
+          Conversar no WhatsApp
+        </a>
+        <a href="#metodo" class="link-arrow">Conheça o método <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+
+    <aside class="hero-badges reveal-up" data-d="5" aria-label="Diferenciais do atendimento">
+      <div><i>01</i><span>Atendimento <b>1 a 1</b>, sem intermediários</span></div>
+      <div><i>02</i><span>Curadoria de <b>imóveis exclusivos</b> e off-market</span></div>
+      <div><i>03</i><span><b>Discrição</b> em cada visita e negociação</span></div>
+    </aside>
+  </div>
+
+  <div class="wrap">
+    <dl class="hero-stats reveal-up" data-d="6">
+      <div><dt>em vendas realizadas</dt><dd><small>R$</small><span data-count="480">0</span><small>mi</small></dd></div>
+      <div><dt>imóveis vendidos</dt><dd><span data-count="320">0</span><small>+</small></dd></div>
+      <div><dt>de experiência no mercado</dt><dd><span data-count="18">0</span><small>anos</small></dd></div>
+      <div><dt>maior venda da carreira</dt><dd><small>R$</small><span data-count="24">0</span><small>mi</small></dd></div>
+    </dl>
+  </div>
+
+  <a href="#marquee" class="scroll-hint" aria-label="Rolar para baixo"><span></span></a>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" id="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Curadoria</span><i>◆</i><span>Discrição</span><i>◆</i><span>Off-market</span><i>◆</i><span>Lago Sul</span><i>◆</i><span>Negociação estratégica</span><i>◆</i><span>Arquitetura</span><i>◆</i><span>Confiança</span><i>◆</i>
+    <span>Curadoria</span><i>◆</i><span>Discrição</span><i>◆</i><span>Off-market</span><i>◆</i><span>Lago Sul</span><i>◆</i><span>Negociação estratégica</span><i>◆</i><span>Arquitetura</span><i>◆</i><span>Confiança</span><i>◆</i>
+  </div>
+</div>
+
+<!-- SOBRE -->
+<section class="section about" id="sobre">
+  <div class="wrap about-grid">
+    <div class="about-media">
+      <div class="frame reveal-clip">
+        <img src="assets/img/about2.webp" alt="Retrato de Lilian Fernandes" loading="lazy" data-parallax="0.06">
+      </div>
+      <div class="seal reveal-up" data-d="2">
+        <span>CRECI</span><b>25.216</b><em>ativo e regular</em>
+      </div>
+    </div>
+
+    <div class="about-copy">
+      <p class="eyebrow reveal-up"><span class="rule"></span>Conheça a Lilian</p>
+      <h2 class="h2 reveal-up" data-d="1">Pessoas reais.<br><em>Objetivos reais.</em></h2>
+      <p class="lead reveal-up" data-d="2">Lilian Fernandes construiu sua trajetória em um princípio simples: ninguém compra ou vende um imóvel — as pessoas vivem, recomeçam, investem e realizam. Por isso, cada atendimento começa por quem está do outro lado da mesa.</p>
+      <div class="prose reveal-up" data-d="3">
+        <p>Corretora com CRECI ativo e especialização em imóveis de alto padrão, Lilian acompanha há <strong>18 anos</strong> famílias, executivos e investidores em decisões que mudam o rumo de uma vida — da primeira residência no Lago Sul à venda de um patrimônio construído ao longo de gerações.</p>
+        <p>Sua metodologia é humana, consultiva e personalizada. Nada de empurrar imóveis: o que existe é escuta, estratégia e respeito ao <em>timing</em> de cada cliente. Apaixonada por arquitetura, design de interiores e pelo mercado imobiliário, Lilian enxerga em cada projeto o que ele pode ser — e traduz isso em decisões seguras.</p>
+      </div>
+      <ul class="about-points reveal-up" data-d="4">
+        <li><b>Compra, venda e investimento</b><span>Perfis e objetivos diferentes, uma única régua: o seu.</span></li>
+        <li><b>Olhar de arquitetura</b><span>Projeto, implantação, luz e potencial de valorização.</span></li>
+        <li><b>Respeito ao seu tempo</b><span>Sem pressa e sem pressão. A decisão é sempre sua.</span></li>
+      </ul>
+      <a href="#contato" class="btn btn-ghost reveal-up" data-d="5" data-magnetic>Agendar uma conversa</a>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section class="section diffs" id="diferenciais">
+  <div class="wrap">
+    <header class="sec-head center">
+      <p class="eyebrow reveal-up"><span class="rule"></span>Diferenciais<span class="rule"></span></p>
+      <h2 class="h2 reveal-up" data-d="1">Um serviço <em>sob medida</em>,<br>do primeiro café à entrega das chaves</h2>
+    </header>
+
+    <div class="diff-grid">
+      <article class="card card-feature reveal-up tilt">
+        <span class="card-n">01</span>
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="24" cy="18" r="7"/><path d="M10 40c0-8 6-13 14-13s14 5 14 13"/></svg>
+        <h3>Atendimento personalizado e consultivo</h3>
+        <p>Cada cliente tem um objetivo, um ritmo e um perfil. O atendimento é desenhado a partir deles — nunca de um catálogo.</p>
+      </article>
+      <article class="card reveal-up tilt" data-d="1">
+        <span class="card-n">02</span>
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M6 22 24 7l18 15v19H6z"/><path d="M19 41V28h10v13"/></svg>
+        <h3>Curadoria exclusiva, inclusive off-market</h3>
+        <p>Acesso a imóveis que nem sempre chegam aos portais, apresentados apenas a quem realmente combina com eles.</p>
+      </article>
+      <article class="card reveal-up tilt" data-d="2">
+        <span class="card-n">03</span>
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M8 34 20 22l8 8 12-14"/><path d="M32 16h8v8"/></svg>
+        <h3>Negociação estratégica</h3>
+        <p>Leitura de mercado, argumentos e condições para defender o melhor valor — sem desgaste para você.</p>
+      </article>
+      <article class="card reveal-up tilt" data-d="1">
+        <span class="card-n">04</span>
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 24h14M18 31h14"/></svg>
+        <h3>Documentação e suporte jurídico</h3>
+        <p>Certidões, contratos e registro conduzidos com rigor, em parceria com especialistas de confiança.</p>
+      </article>
+      <article class="card reveal-up tilt" data-d="2">
+        <span class="card-n">05</span>
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M24 42s14-11 14-22a14 14 0 0 0-28 0c0 11 14 22 14 22z"/><circle cx="24" cy="20" r="5"/></svg>
+        <h3>Acompanhamento em visitas</h3>
+        <p>Você visita com quem conhece cada detalhe: implantação, vizinhança, pontos fortes e o que merece atenção.</p>
+      </article>
+      <article class="card reveal-up tilt" data-d="3">
+        <span class="card-n">06</span>
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="14" cy="14" r="5"/><circle cx="34" cy="14" r="5"/><circle cx="24" cy="36" r="5"/><path d="m18 17 4 15M30 17l-4 15M19 14h10"/></svg>
+        <h3>Rede de parceiros</h3>
+        <p>Arquitetos, decoradores, advogados e despachantes para transformar a compra em uma experiência completa.</p>
+      </article>
+      <article class="card reveal-up tilt" data-d="1">
+        <span class="card-n">07</span>
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M8 40V18M20 40V8M32 40V24M44 40H4"/></svg>
+        <h3>Avaliação precisa para venda</h3>
+        <p>Preço baseado em dados, posicionamento e narrativa do imóvel — para vender bem, e não apenas rápido.</p>
+      </article>
+      <article class="card card-wide reveal-up tilt" data-d="2">
+        <span class="card-n">08</span>
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="14" y="4" width="20" height="40" rx="4"/><path d="M21 38h6"/></svg>
+        <h3>Flexibilidade e atendimento remoto</h3>
+        <p>Horários que respeitam a sua rotina e uma operação digital completa — vídeo-visitas, assinaturas e acompanhamento a distância.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- METODOLOGIA -->
+<section class="section method" id="metodo">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow reveal-up"><span class="rule"></span>Metodologia</p>
+      <h2 class="h2 reveal-up" data-d="1">A jornada, <em>passo a passo</em></h2>
+      <p class="lead reveal-up" data-d="2">Um processo claro, humano e transparente. Você sabe onde está, o que vem a seguir e por quê.</p>
+    </header>
+
+    <ol class="steps" id="steps">
+      <div class="steps-rail"><i id="stepsFill"></i></div>
+
+      <li class="step">
+        <div class="step-dot"><span>1</span></div>
+        <div class="step-body reveal-up">
+          <small>Etapa 01</small>
+          <h3>Diagnóstico</h3>
+          <p>Uma conversa franca para entender seu objetivo, seu perfil, seu orçamento e o seu momento. É aqui que o caminho certo começa a se desenhar.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step-dot"><span>2</span></div>
+        <div class="step-body reveal-up">
+          <small>Etapa 02</small>
+          <h3>Curadoria personalizada</h3>
+          <p>Poucos imóveis, escolhidos a dedo — incluindo oportunidades off-market. Menos ruído, mais relevância.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step-dot"><span>3</span></div>
+        <div class="step-body reveal-up">
+          <small>Etapa 03</small>
+          <h3>Visitas guiadas</h3>
+          <p>Acompanhamento próximo e consultivo, com análise técnica e sensível de cada espaço, tudo com agenda reservada.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step-dot"><span>4</span></div>
+        <div class="step-body reveal-up">
+          <small>Etapa 04</small>
+          <h3>Negociação estratégica</h3>
+          <p>Defesa do melhor valor e das melhores condições, com firmeza, elegância e total transparência.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step-dot"><span>5</span></div>
+        <div class="step-body reveal-up">
+          <small>Etapa 05</small>
+          <h3>Fechamento e pós-venda</h3>
+          <p>Segurança jurídica e tranquilidade até a entrega das chaves — e um relacionamento que continua depois dela.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- PARA QUEM É -->
+<section class="section who" id="perfil">
+  <div class="wrap who-grid">
+    <div class="who-copy">
+      <p class="eyebrow reveal-up"><span class="rule"></span>Para quem é</p>
+      <h2 class="h2 reveal-up" data-d="1">Feito para quem <em>sabe o que valoriza</em></h2>
+      <p class="lead reveal-up" data-d="2">Se o seu momento exige discrição, critério e profundidade de mercado, este atendimento foi desenhado para você.</p>
+
+      <ul class="who-list" id="whoList">
+        <li class="is-active" data-img="assets/img/imovel1.webp"><span>01</span><div><h3>Compradores de alto padrão</h3><p>Quem busca a residência certa — não apenas mais uma opção.</p></div></li>
+        <li data-img="assets/img/ex1.webp"><span>02</span><div><h3>Investidores imobiliários</h3><p>Análise de liquidez, localização e potencial de valorização.</p></div></li>
+        <li data-img="assets/img/ex16.webp"><span>03</span><div><h3>Quem está se mudando de cidade ou país</h3><p>Visitas remotas, relocação organizada e acompanhamento completo.</p></div></li>
+        <li data-img="assets/img/ex11.webp"><span>04</span><div><h3>Proprietários que querem vender bem</h3><p>Avaliação, posicionamento e negociação pelo melhor valor possível.</p></div></li>
+        <li data-img="assets/img/interior1.webp"><span>05</span><div><h3>Quem busca exclusividade off-market</h3><p>Acesso a oportunidades fora do mercado tradicional.</p></div></li>
+      </ul>
+    </div>
+    <div class="who-media reveal-clip">
+      <div class="who-stack" id="whoStack">
+        <img src="assets/img/imovel1.webp" alt="" class="on" loading="lazy">
+      </div>
+      <span class="who-corner tl"></span><span class="who-corner br"></span>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIÊNCIA PREMIUM -->
+<section class="exp" id="experiencia">
+  <div class="exp-bg"><img src="assets/img/interior1.webp" alt="" loading="lazy" data-parallax="0.12"></div>
+  <div class="exp-shade"></div>
+  <div class="wrap exp-inner">
+    <p class="eyebrow reveal-up"><span class="rule"></span>A experiência</p>
+    <h2 class="h2 exp-title reveal-up" data-d="1">Imagine encontrar a casa<br>onde <em>a sua vida acontece.</em></h2>
+    <p class="lead reveal-up" data-d="2">A luz da tarde atravessando a sala. O silêncio do jardim. A certeza de ter feito a escolha certa. É isso que buscamos em cada atendimento.</p>
+
+    <div class="exp-pillars">
+      <div class="reveal-up" data-d="1"><b>Individual</b><span>Atendimento dedicado, do início ao fim.</span></div>
+      <div class="reveal-up" data-d="2"><b>Exclusivo</b><span>Curadoria de imóveis selecionados a dedo.</span></div>
+      <div class="reveal-up" data-d="3"><b>Próximo</b><span>Acompanhamento presente em cada etapa.</span></div>
+      <div class="reveal-up" data-d="4"><b>Discreto</b><span>Visitas e negociações conduzidas com cuidado.</span></div>
+      <div class="reveal-up" data-d="5"><b>Confiável</b><span>Um ambiente de transparência e sofisticação.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTADOS -->
+<section class="section results" id="resultados">
+  <div class="wrap">
+    <header class="sec-head center">
+      <p class="eyebrow reveal-up"><span class="rule"></span>Resultados<span class="rule"></span></p>
+      <h2 class="h2 reveal-up" data-d="1">Confiança que <em>se comprova</em></h2>
+    </header>
+
+    <div class="cases">
+      <article class="case reveal-up">
+        <b class="case-n"><span data-count="8" data-prefix="+">0</span>%</b>
+        <h3>Acima do valor pedido</h3>
+        <p>Residência no Lago Sul vendida acima do preço anunciado, com posicionamento e negociação estratégicos.</p>
+      </article>
+      <article class="case reveal-up" data-d="1">
+        <b class="case-n"><span data-count="11">0</span> dias</b>
+        <h3>Negociação ágil</h3>
+        <p>Do primeiro contato à proposta aceita, com compradores já qualificados e documentação em ordem.</p>
+      </article>
+      <article class="case reveal-up" data-d="2">
+        <b class="case-n"><span data-count="3">0</span>ª compra</b>
+        <h3>Clientes recorrentes</h3>
+        <p>Famílias que voltam — e indicam — a cada nova fase da vida. A maior prova de confiança.</p>
+      </article>
+    </div>
+
+    <div class="testi" id="testi">
+      <svg class="quote" viewBox="0 0 48 36" aria-hidden="true"><path fill="currentColor" d="M0 36V19C0 8 6 1 17 0l1 4C12 6 9 10 9 15h9v21zm28 0V19C28 8 34 1 45 0l1 4c-6 2-9 6-9 11h9v21z"/></svg>
+      <div class="testi-viewport">
+        <blockquote class="slide is-active">
+          <p>Atendimento impecável do início ao fim. A Lilian entendeu exatamente o que buscávamos e nos apresentou poucas opções — todas certeiras.</p>
+          <footer><b>Família M.</b><span>Compradores · Lago Sul</span></footer>
+        </blockquote>
+        <blockquote class="slide">
+          <p>Vendemos pelo valor que queríamos, sem exposição desnecessária e com uma tranquilidade que não imaginávamos ter em um processo desses.</p>
+          <footer><b>R. e C.</b><span>Vendedores · Lago Sul</span></footer>
+        </blockquote>
+        <blockquote class="slide">
+          <p>Mudei de país e fiz toda a compra à distância. Cada etapa foi clara, segura e conduzida com um cuidado raro.</p>
+          <footer><b>Executivo A.</b><span>Relocação · Brasília</span></footer>
+        </blockquote>
+      </div>
+      <div class="testi-nav">
+        <button id="tPrev" aria-label="Depoimento anterior">←</button>
+        <div class="dots" id="tDots"></div>
+        <button id="tNext" aria-label="Próximo depoimento">→</button>
+      </div>
+    </div>
+
+    <div class="trust reveal-up">
+      <div><small>Imobiliária parceira</small><b>ALDF Imóveis</b></div>
+      <div><small>Corretora registrada</small><b>CRECI nº 25.216</b></div>
+      <div><small>Atuação especializada</small><b>Lago Sul · Brasília</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq" id="faq">
+  <div class="wrap faq-grid">
+    <header class="faq-head">
+      <p class="eyebrow reveal-up"><span class="rule"></span>Perguntas frequentes</p>
+      <h2 class="h2 reveal-up" data-d="1">Dúvidas <em>comuns</em>,<br>respostas claras</h2>
+      <p class="lead reveal-up" data-d="2">Não encontrou o que procurava? Fale diretamente com a Lilian.</p>
+      <a href="https://wa.me/5561983401000?text=Ol%C3%A1%2C%20Lilian!%20Tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener" class="link-arrow reveal-up" data-d="3">Perguntar no WhatsApp <span aria-hidden="true">→</span></a>
+    </header>
+
+    <div class="acc" id="acc">
+      <details class="reveal-up" open>
+        <summary><span>Quais regiões e tipos de imóveis você atende?</span><i></i></summary>
+        <div><p>A atuação é dedicada ao Lago Sul, com presença também no Lago Norte, Park Way e Jardim Botânico. Atendo casas, mansões, terrenos e coberturas de alto padrão, além de oportunidades de investimento selecionadas.</p></div>
+      </details>
+      <details class="reveal-up">
+        <summary><span>Como funciona o processo de compra e venda?</span><i></i></summary>
+        <div><p>Tudo começa com um diagnóstico do seu objetivo. Na compra, seguimos com curadoria, visitas guiadas, negociação e fechamento. Na venda, avaliamos o imóvel, definimos o posicionamento, qualificamos interessados e conduzimos a negociação até a entrega das chaves.</p></div>
+      </details>
+      <details class="reveal-up">
+        <summary><span>Quais documentos são necessários?</span><i></i></summary>
+        <div><p>Em geral, documentos pessoais, comprovante de estado civil e de renda, além de matrícula atualizada e certidões do imóvel e dos vendedores. Cada caso tem particularidades, e eu acompanho você, com apoio jurídico, para que nada fique pendente.</p></div>
+      </details>
+      <details class="reveal-up">
+        <summary><span>Como funcionam a comissão e as condições de atendimento?</span><i></i></summary>
+        <div><p>A comissão segue a tabela de referência do mercado e é combinada de forma transparente, antes de qualquer passo. Na compra, o serviço costuma ser custeado pelo vendedor; na venda, as condições são definidas em contrato, de maneira clara.</p></div>
+      </details>
+      <details class="reveal-up">
+        <summary><span>Você atende clientes que estão fora da cidade?</span><i></i></summary>
+        <div><p>Sim. Realizo vídeo-visitas, apresentações digitais e acompanho assinaturas e processos de forma remota, com a mesma atenção do atendimento presencial, para quem está em outra cidade ou em outro país.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta" id="contato">
+  <div class="cta-bg"><img src="assets/img/imovel1.webp" alt="" loading="lazy" data-parallax="0.1"></div>
+  <div class="cta-shade"></div>
+  <div class="wrap cta-inner">
+    <p class="eyebrow reveal-up"><span class="rule"></span>O próximo passo<span class="rule"></span></p>
+    <h2 class="cta-title reveal-up" data-d="1">O endereço certo<br>pode mudar <em>tudo.</em></h2>
+    <p class="lead reveal-up" data-d="2">A sua carreira, a rotina da sua família, a forma como você vive e recebe. Vamos conversar, com reserva e sem compromisso, sobre o seu próximo capítulo.</p>
+    <a href="https://wa.me/5561983401000?text=Ol%C3%A1%2C%20Lilian!%20Quero%20conversar%20sobre%20o%20meu%20pr%C3%B3ximo%20endere%C3%A7o." target="_blank" rel="noopener" class="btn btn-gold btn-xl reveal-up" data-d="3" data-magnetic>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a12 12 0 0 0 5.6 1.4C18.6 23.7 24 18.4 24 11.8c0-3.2-1.2-6.1-3.5-8.3zM12 21.6c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2C2.1 6.4 6.5 2 12 2c2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.1c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg>
+      Iniciar conversa no WhatsApp
+    </a>
+    <p class="cta-note reveal-up" data-d="4">(61) 98340-1000 · Atendimento com hora marcada</p>
+  </div>
+</section>
+
+</main>
+
+<!-- RODAPÉ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="assets/img/logo-stacked.webp" alt="Lilian Fernandes">
+        <p>Corretora de imóveis de alto padrão.<br>Brasília — DF · Lago Sul</p>
+        <p class="dim">Em parceria com ALDF Imóveis<br>CRECI nº 25.216</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <a href="#sobre">Sobre a Lilian</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#metodo">Metodologia</a>
+        <a href="#perfil">Para quem é</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#faq">Perguntas frequentes</a>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <a href="https://wa.me/5561983401000" target="_blank" rel="noopener">WhatsApp (61) 98340-1000</a>
+        <a href="mailto:contato@lilianfernandes.com.br">contato@lilianfernandes.com.br</a>
+        <span>Brasília — DF · Atendimento com hora marcada</span>
+        <div class="social">
+          <a href="https://www.instagram.com/lilianfernandesimoveis/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/lilianfernandesimoveis/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+          <a href="https://www.linkedin.com/in/lilianfernandesimoveis/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 0 1 6 0v4"/></svg></a>
+          <a href="https://www.youtube.com/@lilianfernandesoliveira/videos" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© <span id="year">2026</span> Lilian Fernandes. Todos os direitos reservados.</p>
+      <p>CRECI nº 25.216. As informações, valores, metragens e imagens apresentados são meramente ilustrativos, estão sujeitos a alterações ou retirada sem aviso prévio e não constituem oferta vinculante. Confirme disponibilidade e condições diretamente com a corretora.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/5561983401000?text=Ol%C3%A1%2C%20Lilian!" class="fab" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a12 12 0 0 0 5.6 1.4C18.6 23.7 24 18.4 24 11.8c0-3.2-1.2-6.1-3.5-8.3zM12 21.6c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2C2.1 6.4 6.5 2 12 2c2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.1c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
